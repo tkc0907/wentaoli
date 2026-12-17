@@ -1,28 +1,42 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>週末活動儀表板｜12/19–12/20 桃園</title>
+<title>文桃里假日休閑資訊｜12/19–12/20 桃園週末活動</title>
 <meta name="description" content="2026年12月19日至20日桃園週末天氣與16項活動整理。">
 <style>
-*{box-sizing:border-box} body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:#fff8ee;color:#263238;font-size:18px;line-height:1.6}
-header{background:linear-gradient(135deg,#ffe3ec,#e3f2fd);padding:28px 18px;text-align:center}
-h1{margin:0;font-size:34px} .sub{font-size:20px;font-weight:700}
-main{max-width:860px;margin:auto;padding:16px}
-.weather{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.wcard{background:#e8f4ff;border:2px solid #90caf9;border-radius:16px;padding:16px}
-.wcard h2{margin:0 0 6px;font-size:23px} .big{font-size:28px;font-weight:800}
-.filters{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
-button{font-size:18px;font-weight:700;padding:10px 18px;border-radius:999px;border:2px solid #ef6c00;background:#fff;color:#bf360c;cursor:pointer}
-button.active{background:#ef6c00;color:#fff}
-.card{background:#fff;border:1px solid #f0d9b5;border-left:8px solid #ffb74d;border-radius:14px;padding:16px;margin:14px 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-.card h2{font-size:23px;margin:8px 0} .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:#546e7a;font-size:16px}
-.badge{background:#fff3e0;color:#bf360c;font-weight:800;border-radius:999px;padding:2px 12px}
-.venue{font-weight:700} .price{color:#2e7d32;font-weight:700} a{color:#1565c0;font-weight:700}
-footer{text-align:center;color:#607d8b;padding:24px 16px 40px;font-size:16px}
-@media(max-width:560px){.weather{grid-template-columns:1fr} h1{font-size:30px} body{font-size:17px}}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:#fdf6e9;color:#2b2118;font-size:18px;line-height:1.65;overflow-x:hidden}
+header{position:relative;background:linear-gradient(160deg,#14532d 0%,#166534 55%,#7f1d1d 130%);color:#fff8e7;padding:44px 18px 34px;text-align:center;overflow:hidden}
+header::before{content:"✦ ❄ ✦ ❄ ✦ ❄ ✦ ❄ ✦ ❄ ✦";position:absolute;top:10px;left:0;right:0;font-size:16px;letter-spacing:14px;color:rgba(255,215,130,.85);white-space:nowrap}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(90deg,#b91c1c 0 26px,#f59e0b 26px 52px,#15803d 52px 78px,#facc15 78px 104px);opacity:.9}
+.lights{display:flex;justify-content:center;gap:26px;margin:6px 0 14px}
+.lights i{width:14px;height:14px;border-radius:50%;display:block;box-shadow:0 0 12px 3px currentColor}
+.lights i:nth-child(4n+1){background:#f87171;color:#f87171}.lights i:nth-child(4n+2){background:#facc15;color:#facc15}
+.lights i:nth-child(4n+3){background:#4ade80;color:#4ade80}.lights i:nth-child(4n+4){background:#fbbf24;color:#fbbf24}
+h1{margin:0;font-size:40px;letter-spacing:2px;color:#fff8e7;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.credit{margin:8px 0 0;font-size:15px;color:#fde68a;letter-spacing:1px}
+.sub{font-size:21px;font-weight:800;margin:18px 0 4px;color:#ffffff}
+.hint{margin:4px 0 6px;font-size:18px;color:#fef3c7}
+main{max-width:860px;margin:auto;padding:20px 16px 8px}
+.weather{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.wcard{background:linear-gradient(150deg,#ffffff,#fef3c7);border:2px solid #d4a017;border-radius:20px;padding:18px;box-shadow:0 4px 14px rgba(127,29,29,.12)}
+.wcard h2{margin:0 0 6px;font-size:23px;color:#14532d} .big{font-size:30px;font-weight:800;color:#991b1b}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+button{font-size:18px;font-weight:700;padding:10px 20px;border-radius:999px;border:2px solid #991b1b;background:#fff;color:#7f1d1d;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+button.active{background:linear-gradient(135deg,#b91c1c,#7f1d1d);color:#fff8e7;border-color:#d4a017}
+.card{background:#fffdf7;border:1px solid #ecd9ac;border-left:8px solid #15803d;border-radius:18px;padding:18px;margin:16px 0;box-shadow:0 4px 14px rgba(43,33,24,.08)}
+.card:nth-of-type(even){border-left-color:#b91c1c}
+.card h2{font-size:23px;margin:8px 0;color:#3f2d16} .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:#6b5b45;font-size:16px}
+.badge{background:#14532d;color:#fde68a;font-weight:800;border-radius:999px;padding:2px 14px}
+.venue{font-weight:700} .price{color:#15803d;font-weight:800} a{color:#991b1b;font-weight:700}
+footer{text-align:center;color:#6b5b45;padding:24px 16px 44px;font-size:16px}
+@media(max-width:560px){.weather{grid-template-columns:1fr} h1{font-size:32px} body{font-size:17px} .lights{gap:16px}}
 </style></head><body>
-<header><h1>🎄 週末活動儀表板</h1><p class="sub">2026 年 12 月 19 日（六）– 12 月 20 日（日）・桃園</p>
-<p>兩天都有陣雨，出門記得帶傘；週日體感偏冷，注意保暖。</p></header>
+<header><div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<h1>🎄 文桃里假日休閑資訊 🎄</h1>
+<p class="credit">資料整理提供：桃園市。龜山區。文桃里里長 林沛晴</p>
+<p class="sub">2026 年 12 月 19 日（六）– 12 月 20 日（日）・桃園週末活動</p>
+<p class="hint">兩天都有陣雨，出門記得帶傘；週日體感偏冷，注意保暖。</p></header>
 <main>
 <section class="weather" aria-label="週末天氣">
 <div class="wcard"><h2>12/19（六）🌧️ 陣雨</h2><div class="big">15–24°C</div><p>體感 15–27°C<br>降雨機率 100%<br>☂️ 降雨機率高，記得帶傘</p></div>
