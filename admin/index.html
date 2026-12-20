@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文桃里里長管理</title>
+<meta name="robots" content="noindex,nofollow">
+<style>html,body{margin:0;padding:0;height:100%}iframe{border:0;width:100%;height:100dvh;display:block}</style>
+</head>
+<body>
+<iframe id="app" title="文桃里里長管理" allow="clipboard-write"></iframe>
+<script>
+var q=new URLSearchParams(location.search);
+var url='https://script.google.com/macros/s/AKfycbyM_SuYlC8w3EpYBQ1CuhrVHQds_VjtgnXinexipE8ChV7z2fTZ37Df-g0BzEI8Rkrj/exec?app=admin';
+if(q.get('reply'))url+='&reply='+encodeURIComponent(q.get('reply'));
+document.getElementById('app').src=url;
+</script>
+</body>
+</html>
