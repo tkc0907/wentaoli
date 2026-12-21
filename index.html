@@ -33,9 +33,19 @@
 </head>
 <body>
 <iframe
+  id="appFrame"
   src="https://script.google.com/macros/s/AKfycbwa6uuMawFqXVfqD1jqCeaK_CEuL00bU7DK4uPv9Qb7wkcJm-hBvdewMhybkyWMpIkx/exec"
   title="文桃里里民資訊站"
   allow="camera; microphone; geolocation; clipboard-write"
   allowfullscreen></iframe>
+<script>
+  // LINE@ 深連結轉發：?go=report（里民意見反應）/?go=news（最新公告）
+  (function () {
+    var go = new URLSearchParams(window.location.search).get('go');
+    if (go === 'report' || go === 'news') {
+      document.getElementById('appFrame').src += '?go=' + go;
+    }
+  })();
+</script>
 </body>
 </html>
